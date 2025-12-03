@@ -1,7 +1,7 @@
 <template>
   <h2> {{ title }} </h2>
   <ul>
-    <ContentsItems
+    <ContentsItem
       v-for="item in items"
       :key="item.title"
       :title="item.title"
@@ -12,11 +12,11 @@
 </template>
 
 <script setup lang="ts">
-import type { Props as Items } from './items.vue'
+import type { Props as Item } from './item.vue'
 
 interface Props {
   title: string
-  items: Items[]
+  items: Item[]
 }
 
 defineProps<Props>()

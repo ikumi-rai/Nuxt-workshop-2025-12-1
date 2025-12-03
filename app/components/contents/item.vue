@@ -4,7 +4,7 @@
   </li>
   <template v-if="children">
     <ul>
-      <ContentsItems
+      <ContentsItem
         v-for="child in children"
         :key="child.title"
         :title="child.title"
